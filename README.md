@@ -1,57 +1,32 @@
 🛡️ Credit Card Fraud Detection
 
-A machine learning project to detect fraudulent credit card transactions.
-Includes a trained ML model, preprocessing pipeline, and a Streamlit app for real-time prediction.
+Machine Learning + Streamlit | Real-time Fraud Prediction
 
-📌 Overview
+A lightweight ML project that detects fraudulent credit card transactions using preprocessing, SMOTE balancing, and a trained model deployed through a Streamlit web app.
 
-This project builds a classification model to identify fraud based on transaction features.
-It includes:
+🚀 What’s Inside
 
-Data preprocessing & feature scaling
+🔍 ML Model trained on transaction data
 
-Handling imbalance using SMOTE
+⚖️ SMOTE to handle imbalance
 
-Model training and evaluation
+📊 StandardScaler for feature scaling
 
-A Streamlit interface for user-friendly prediction
+💾 Saved model + scaler using joblib
 
-Saved model + scaler files using joblib
+🌐 Streamlit UI for live predictions
 
-📦 Project Structure
-app.py                # Streamlit app  
-frauddetection.py     # Model training script  
-fraud_model.joblib    # Saved ML model  
-scaler.joblib         # StandardScaler object  
-requirements.txt  
-README.md
+📁 Project Files
+app.py               → Streamlit app
+frauddetection.py    → Model training script
+fraud_model.joblib   → Trained model
+scaler.joblib        → Scaler for preprocessing
+requirements.txt
 
-⚙️ Tech Used
-
-Python, Pandas, NumPy
-
-Scikit-Learn
-
-SMOTE (imbalanced-learn)
-
-Joblib
-
-Streamlit
-
-▶️ How to Run
+▶️ Run the App
 pip install -r requirements.txt
 streamlit run app.py
 
-📊 Model Highlights
+🎯 Summary
 
-Uses StandardScaler for scaling
-
-Balanced dataset using SMOTE
-
-Evaluated using Accuracy, Precision, Recall, F1-score, ROC Curve
-
-Final model saved for deployment
-
-🎯 Result
-
-A working fraud detection system capable of predicting whether a transaction is fraudulent or legitimate through an interactive web interface.
+A clean, fast, and interactive fraud detection system that predicts whether a transaction is Fraud or Not Fraud using a deployed ML model.
